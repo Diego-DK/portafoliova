@@ -1,0 +1,339 @@
+ /* Reset básico */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      background: #d3adffad;
+      color: #333;
+    }
+
+    /* Barra de navegación */
+    nav {
+      background: #333;
+      padding: 15px;
+      position: sticky;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 1000;
+    }
+
+    nav ul {
+      display: flex;
+      justify-content: right;
+      list-style: none;
+    }
+
+    nav ul li {
+      margin: 0 15px;
+    }
+
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #00bcd4;
+    }
+
+
+    /* Secciones */
+    section {
+      padding: 100px 20px;
+      text-align: center;
+      min-height: 100vh;
+    }
+
+    #inicio {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 60px 10%;
+        min-height: 100vh;
+        position: relative;
+        overflow: hidden;
+        background-image:url(../img/fondo-realista-estilo-futurista_23-2149129125.avif);
+        opacity: 0.7;
+        background-size: cover; /* hace que la imagen cubra todo */ 
+        background-position: center; /* centra la imagen */
+        height: 100%;
+        color: #d3adffad;
+      
+        
+    }
+      
+/* Texto a la izquierda */
+    .inicio-text{
+      max-width: 70%;
+      color: #000000;
+      opacity: 5;
+    }
+
+    .inicio-text h1 {
+      font-size: 3rem;
+      margin: 0;
+      opacity: 5;
+    }
+
+   .inicio-text h2 {
+      font-size: 1.2rem;
+      opacity: 5;
+    }
+
+    .inicio-text .btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 12px 24px;
+      background: #8b5cf6;
+      border-radius: 30px;
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+      opacity: 5;
+    }
+
+    .inicio-text .btn:hover {
+      background: #6000fc;
+      }
+
+
+      #sobre-mi{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 60px 15%;
+        min-height: 100vh;
+        position: relative;
+        overflow: hidden;
+        background-color: #00bcd4;
+      }
+
+      /* Imagen a la derecha */
+
+      .inicio-img img {
+          position: relative;
+          z-index: 2;
+          width: 100%;
+          height: auto;
+          object-fit: cover;
+          top: 0;
+        }
+
+      /* Círculo decorativo detrás */
+      .inicio-img .bg-shape {
+        position: absolute;
+        top: 40%;
+        left: 83%;
+        width: 420px;
+        height: 420px;
+        border-radius: 50%;
+        background: radial-gradient(circle, rgba(139,92,246,0.8) 0%, transparent 70%);
+        transform: translate(-50%, -50%);
+        z-index: 1;
+      }
+      
+      .sobre-mi-text h2{
+        position: relative;
+        margin-top: 50%;
+        text-align: center;
+      }
+
+      .sobre-mi-text p{
+        text-align: left;
+        width: 425px;
+        height: 421px;
+      }
+
+      
+      
+
+      .sobre-mi-text{
+        color: #1d1c1c;
+        justify-content: left;
+      }
+
+
+     
+
+    #servicios{
+      background: #00bcd4;
+      justify-content: center;
+    }
+
+
+    .carousel-container {
+  position: relative;
+  width: 90%;
+  margin: auto;
+  overflow: hidden;
+  padding: 2rem 0;
+}
+
+.carousel {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+  gap: 1rem;
+}
+
+.card {
+  flex: 0 0 450px; /* ancho de cada tarjeta */
+  background: #f3f4f691;
+  border-radius: 15px;
+  text-align: center;
+  padding: 5rem;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.card img {
+  width: 100%;/* ancho fijo */
+  height: 500px;  /* alto fijo */
+  border-radius: 5px;
+  margin-bottom: 3rem;
+}
+
+.card h3 {
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.card p {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+/* Botones flechas */
+button.prev, button.next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: white;
+  border: 1px solid #ccc;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  font-size: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+  z-index: 10;
+}
+button.prev:hover, button.next:hover {
+  background: #ddd;
+}
+
+button.prev { left: 10px; }
+button.next { right: 10px; }
+
+#portafolio{
+  background: none;
+}
+
+#portafolio img{
+  justify-items: left;
+    width: 40%;/* ancho fijo */
+    height: 400px;  /* alto fijo */
+}
+
+    /* Contacto */
+    #contacto p {
+      margin: 10px 0;
+    }
+
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+
+     .contact-form {
+      width: 500px;
+      max-width: 90%;
+      margin: 50px auto;
+      background: #ffffff20;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0px 5px 15px rgba(0,0,0,0.2);
+      color: #fff;
+    }
+
+    .contact-form h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      font-size: 26px;
+      font-weight: bold;
+    }
+
+    .contact-form label {
+      display: block;
+      margin: 10px 0 5px;
+      font-weight: bold;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+      width: 100%;
+      padding: 10px;
+      border: none;
+      border-radius: 8px;
+      outline: none;
+      font-size: 14px;
+    }
+
+    .contact-form textarea {
+      resize: none;
+      height: 100px;
+    }
+
+    .contact-form button {
+      width: 100%;
+      padding: 12px;
+      border: none;
+      border-radius: 8px;
+      background: #fff;
+      color: #2dc7c9;
+      font-size: 16px;
+      font-weight: bold;
+      margin-top: 15px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .contact-form button:hover {
+      background: #f4f4f4;
+    }
+
+    /* Botón flotante de WhatsApp */
+.whatsapp-button {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 60px;
+  height: 60px;
+  background-color: #25d366;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  z-index: 999;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.whatsapp-button:hover {
+  background-color: #20b955;
+  transform: scale(1.1);
+}
+
+.whatsapp-button img {
+  width: 35px;
+  height: 35px;
+}
